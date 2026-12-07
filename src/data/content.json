@@ -1,34 +1,106 @@
 {
-  "title": "InkStack Landing",
-  "excerpt": "Sitio estático generado con Astro y gestionado desde InkStack CMS.",
-  "seoTitle": "InkStack Landing — Sitio Estático",
-  "seoDesc": "Plantilla base de Landing Page en Astro con soporte para bloques tipados, SEO y telemetría.",
-  "canonicalUrl": "",
-  "slug": "home",
-  "author": "Equipo CMS",
+  "title": "Landing CMS",
+  "excerpt": "",
+  "seoTitle": "Landing CMS",
+  "seoDesc": "",
+  "canonicalUrl": "https://253464-daniela.github.io/landing-page-cms",
+  "slug": "landing-principal",
+  "author": "Editor",
+  "category": "Landing",
+  "date": "2026-12-07",
+  "readTime": 1,
+  "tags": [],
+  "showToc": false,
+  "coverImage": "",
+  "analytics": {
+    "beacon_url": "https://metrics-navigation.onrender.com/v1/beacon.js",
+    "beacon_key": "pk_live_523a275c80d5043780b412cbd00ca88690c643c93447215a",
+    "site_slug": "landing-page-cms",
+    "ga4_measurement_id": ""
+  },
   "blocks": [
     {
-      "id": "b1",
-      "type": "h2",
-      "text": "Publicación estática rápida y verificable"
+      "id": "b_w2h4tpx",
+      "type": "hero",
+      "title": "Impulsa tu producto en minutos",
+      "text": "Una propuesta de valor clara, directa y enfocada en conversión.",
+      "ctaLabel": "Comenzar ahora",
+      "ctaUrl": "#contacto",
+      "secondaryLabel": "Ver demo",
+      "secondaryUrl": "#features"
     },
     {
-      "id": "b2",
-      "type": "paragraph",
-      "text": "Esta landing consume src/data/content.json con los 9 tipos de bloques del editor."
+      "id": "b_01r3j9b",
+      "type": "features",
+      "title": "Características principales",
+      "landingItems": [
+        {
+          "badge": "⚡",
+          "title": "Rápido por diseño",
+          "description": "Sitios estáticos listos en segundos."
+        },
+        {
+          "badge": "🔒",
+          "title": "Seguro",
+          "description": "Sin servidores expuestos ni mantenimiento."
+        },
+        {
+          "badge": "📈",
+          "title": "Medible",
+          "description": "Analítica integrada desde el primer día."
+        }
+      ]
     },
     {
-      "id": "b3",
-      "type": "callout",
-      "variant": "info",
-      "title": "Despliegue automático",
-      "text": "Cada cambio publicado genera un commit real y dispara GitHub Actions hacia GitHub Pages."
+      "id": "b_3a7ohuy",
+      "type": "stats",
+      "title": "Resultados que importan",
+      "landingItems": [
+        {
+          "title": "99.9%",
+          "description": "Disponibilidad"
+        },
+        {
+          "title": "< 50ms",
+          "description": "Tiempo de respuesta"
+        },
+        {
+          "title": "100/100",
+          "description": "Puntuación SEO"
+        }
+      ]
     },
     {
-      "id": "b4",
-      "type": "list",
-      "ordered": false,
-      "text": "- Metadatos SEO y Open Graph\n- Telemetría sin cookies con beacon.js\n- Compatibilidad con rutas base de GitHub Pages"
+      "id": "b_fs9uq80",
+      "type": "cta",
+      "title": "¿Listo para dar el siguiente paso?",
+      "text": "Crea tu primer proyecto gratis y publícalo hoy mismo.",
+      "ctaLabel": "Empezar gratis",
+      "ctaUrl": "#"
+    },
+    {
+      "id": "b_ul5vx9r",
+      "type": "faq",
+      "title": "Preguntas frecuentes",
+      "landingItems": [
+        {
+          "title": "¿Tiene costo inicial?",
+          "description": "No, puedes comenzar en el plan gratuito."
+        },
+        {
+          "title": "¿Puedo usar mi dominio?",
+          "description": "Sí, es compatible con dominios personalizados."
+        }
+      ]
+    },
+    {
+      "id": "b_rkchna4",
+      "type": "contact",
+      "title": "Contáctanos",
+      "text": "¿Tienes dudas o quieres una demo? Escríbenos y te respondemos pronto.",
+      "cite": "hola@tudominio.com",
+      "ctaLabel": "Enviar mensaje",
+      "ctaUrl": ""
     }
   ]
 }
