@@ -1,0 +1,44 @@
+---
+import BaseLayout from '../layouts/BaseLayout.astro';
+import BlockRenderer, { type CmsBlock } from '../components/BlockRenderer.astro';
+import content from '../data/content.json';
+
+interface LandingContent {
+  title: string;
+  excerpt?: string;
+  seoTitle?: string;
+  seoDesc?: string;
+  canonicalUrl?: string;
+  coverImage?: string;
+  blocks?: CmsBlock[];
+}
+
+const data = content as LandingContent;
+const blocks = (data.blocks || []) as CmsBlock[];
+const coverImage = data.coverImage || '';
+---
+
+<BaseLayout
+  title={data.title}
+  seoTitle={data.seoTitle}
+  seoDesc={data.seoDesc}
+  canonicalUrl={data.canonicalUrl}
+  ogImage={coverImage || undefined}
+>
+  <header class="hero">
+    {
+      coverImage && (
+        <img
+          src={coverImage}
+          alt={data.title}
+          style="width: 100%; max-height: 420px; object-fit: cover; border-radius: 12px; margin-bottom: 20px;"
+        />
+      )
+    }
+    <h1>{data.title}</h1>
+    {data.excerpt && <p>{data.excerpt}</p>}
+  </header>
+  <main>
+    <BlockRenderer blocks={blocks} />
+  </main>
+</BaseLayout>
