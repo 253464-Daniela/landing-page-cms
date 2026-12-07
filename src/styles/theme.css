@@ -3,11 +3,11 @@
   --surface: #ffffff;
   --text: #0f172a;
   --muted: #475569;
-  --accent: #2563eb;
+  --accent: #ea580c;
   --border: #e2e8f0;
-  --font-heading: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
-  --font-body: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
-  --font-code: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
-  --font-size-base: 16px;
-  --line-height-base: 1.7;
+  --font-heading: 'Inter', sans-serif;
+  --font-body: 'Inter', sans-serif;
+  --font-code: 'IBM Plex Mono', monospace;
+  --font-size-base: 15px;
+  --line-height-base: 1.65;
 }
